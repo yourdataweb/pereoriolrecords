@@ -1,0 +1,211 @@
+{
+  "lang": "en",
+  "locale": "en_GB",
+  "ogLocale": "en_GB",
+  "pathPrefix": "../",
+  "countryName": "Spain",
+  "brand_sub": "Vinils · Vilanova i la Geltrú",
+  "nav": {
+    "s1": "The shop",
+    "s2": "What you'll find",
+    "s3": "How to buy",
+    "s4": "Behind the counter",
+    "s5": "Reviews",
+    "contact": "Contact",
+    "skip": "Skip to main content",
+    "label": "Main navigation"
+  },
+  "hero": {
+    "eyebrow": "Carrer de la Unió, 23 · Vilanova i la Geltrú",
+    "title": "Botiga de vinils a Vilanova",
+    "subtitle": "New and second-hand records, classic rock and things you will not find elsewhere. You can listen before deciding, and there is always someone who knows.",
+    "ctaPrimary": "Call the shop",
+    "ctaSecondary": "Get directions",
+    "fact1": "New and second-hand vinyl",
+    "fact2": "Rock, jazz and new releases",
+    "fact3": "Listen before you buy",
+    "viewOnGoogle": "See the Google listing",
+    "photoAlt": "Inside the record shop, with shelves full of records",
+    "photoCredit": "Photo",
+    "headline": "A record shop in Vilanova"
+  },
+  "about": {
+    "eyebrow": "The shop",
+    "title": "A shop where records are chosen with the ears",
+    "lead": "Pere Oriol Records is a record shop on Carrer de la Unió in Vilanova. It sells new and second-hand vinyl and is a regular stop for collectors.",
+    "body1": "The shelves are arranged by genre, and behind the counter is someone who knows what is there and what is missing. You can ask for a particular record, have one ordered in, or spend a while digging without anyone trying to sell you anything.",
+    "body2": "Customers describe it as a place where you always find something: the record you had been hunting for years and another you did not know you wanted. Prices are fair and you can listen before buying.",
+    "fact1Label": "On som",
+    "fact1Value": "Carrer de la Unió",
+    "fact2Label": "Gèneres",
+    "fact2Value": "Rock, jazz i més",
+    "fact3Label": "Estat",
+    "fact3Value": "Revisat i escoltable",
+    "fact4Label": "Preus",
+    "fact4Value": "Raonables"
+  },
+  "features": {
+    "eyebrow": "What you'll find",
+    "title": "What the shop stocks",
+    "lead": "Records arranged by genre, with new releases on one side and a second-hand section that changes often.",
+    "items": {
+      "p1": {
+        "title": "Rock and classics",
+        "text": "The rock you know on vinyl, including titles that are hard to find in Europe."
+      },
+      "p2": {
+        "title": "Jazz and soul",
+        "text": "A small, chosen section with originals and reissues at a fair price."
+      },
+      "p3": {
+        "title": "New releases",
+        "text": "What comes out each month, for anyone who wants to hear it before the streaming services."
+      },
+      "p4": {
+        "title": "Second hand",
+        "text": "Checked records with the condition stated, for a specific find or a bargain."
+      },
+      "p5": {
+        "title": "Orders",
+        "text": "If a title is not in, it can be ordered from the distributor and you are told when it arrives."
+      },
+      "p6": {
+        "title": "Listen in the shop",
+        "text": "A turntable and headphones to try the record before deciding."
+      }
+    }
+  },
+  "menu": {
+    "eyebrow": "How to buy",
+    "title": "Come in, dig, listen",
+    "lead": "Nothing has to be bought to spend a while looking through the shelves.",
+    "note": "If you are buying a gift, say who it is for and what they like: easier to get right than a list.",
+    "items": {
+      "s1": {
+        "title": "You look at the shelves",
+        "text": "Arranged by genre, with new releases and second-hand deliberately mixed in."
+      },
+      "s2": {
+        "title": "You ask",
+        "text": "If you are after something specific, we check whether it is in or can be ordered."
+      },
+      "s3": {
+        "title": "You listen",
+        "text": "The record can be played before you buy it, especially if it is second-hand."
+      },
+      "s4": {
+        "title": "You take it away",
+        "text": "In a protective sleeve if needed, with advice on looking after it."
+      }
+    }
+  },
+  "aside": {
+    "eyebrow": "Behind the counter",
+    "title": "The record gets handled before it is bought",
+    "text": "A second-hand record is not the same as a new one: the vinyl and the sleeve both need checking. In the shop it can be inspected and played, which is why there are no surprises at home.",
+    "note": "If you are after a particular title, ask: it may be behind the counter, or it can be ordered.",
+    "chip1": "Rock",
+    "chip2": "Jazz",
+    "chip3": "New releases",
+    "chip4": "Second hand"
+  },
+  "reviews": {
+    "eyebrow": "Reviews",
+    "title": "What customers say",
+    "lead": "Reviews published on the shop's Google listing, reproduced as they were written.",
+    "starsLabel": "{n} out of 5 stars",
+    "reviewsWord": "reviews",
+    "onGoogle": "on Google",
+    "readAll": "Read all reviews",
+    "items": {
+      "r1": {
+        "text": "Lovely shop with some amazing albums and an owner who knows his stuff. I will be coming back!",
+        "author": "Monaghan",
+        "meta": "10 months ago",
+        "stars": 5
+      },
+      "r2": {
+        "text": "A really nice place with a broad selection of records at reasonable prices. The owner is a really nice person. I appreciate that you can listen to the records before buying them.",
+        "author": "Andrei Rachita",
+        "meta": "2 years ago",
+        "stars": 5
+      },
+      "r3": {
+        "text": "Really great selection at really fair prices. Lots of great classic rock on vinyl that is hard to find in the United States.",
+        "author": "Brian Stone",
+        "meta": "2 years ago",
+        "stars": 5
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Drop by or call",
+    "lead": "To check whether a title is in, call or write. To browse, it is worth coming in.",
+    "addressLabel": "Address",
+    "phoneNote": "Direct line to the shop.",
+    "plusCodeLabel": "Plus code",
+    "listingLabel": "Google listing",
+    "mapNote": "The map loads once you accept cookies. You can also open the location directly in Google Maps.",
+    "mapLoad": "Load the map",
+    "mapTitle": "Map showing the shop location",
+    "ctaCall": "Call the shop",
+    "ctaDirections": "Directions",
+    "whatsappCta": "Message on WhatsApp"
+  },
+  "footer": {
+    "tagline": "Record shop on Carrer de la Unió, Vilanova i la Geltrú.",
+    "navTitle": "Sections",
+    "contactTitle": "Contact",
+    "legalTitle": "Information",
+    "siteLink": "Google listing",
+    "legal": "This site only uses analytics cookies, and only if you accept them. No advertising, no visitor profiles."
+  },
+  "meta": {
+    "title": "Pere Oriol Records · Botiga de vinils a Vilanova · Vilanova i la Geltrú",
+    "description": "Botiga de vinils al Carrer de la Unió, 23, Vilanova i la Geltrú. Discos nous i de segona mà, rock clàssic, jazz i novetats, amb possibilitat d'escoltar-los abans de comprar.",
+    "ogAlt": "Pere Oriol Records, botiga de vinils a Vilanova i la Geltrú"
+  },
+  "brand": {
+    "sub": "Records · Vilanova i la Geltrú"
+  },
+  "cookies": {
+    "policy": "Cookies",
+    "accept": "Accept",
+    "reject": "Essentials only",
+    "text": "We use analytics cookies to see how the site is used. You can accept them or keep only the essential ones."
+  },
+  "a11y": {
+    "langSwitch": "Language switch",
+    "menuToggle": "Open the menu"
+  },
+  "offer": {
+    "kicker": "We built it for your business",
+    "title": "You only have to decide whether you want it.",
+    "lead": "",
+    "priceWasLabel": "Building it from scratch",
+    "priceWas": "€800 – 1,800 + maintenance",
+    "priceNowLabel": "With us",
+    "priceNow": "€120",
+    "priceNowNote": "a year + VAT",
+    "priceEquiv": "That is €10 a month, all included.",
+    "features": [
+      "Three languages: Catalan, Spanish and English",
+      "Ready for Google and for AI assistants",
+      "Your real Google reviews, already in place",
+      "Built for phone, tablet and desktop"
+    ],
+    "until": "Online until",
+    "days": "{n} days left",
+    "cta": "I'll take it",
+    "ctaPhone": "Call and keep it",
+    "ctaMail": "Write and keep it",
+    "contact": "Talk to someone on the team",
+    "call": "Call us",
+    "close": "Close",
+    "pill": "What is this website?",
+    "foot": "Secure payment. {terms}. If you do not want it, we take it down when the period ends at no cost.",
+    "termsLabel": "Terms",
+    "termsHref": "https://static-websites.datarellie.com/conditions.html"
+  }
+}
