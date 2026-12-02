@@ -1,210 +1,211 @@
 {
-  "lang": "ca",
-  "locale": "ca_ES",
-  "ogLocale": "ca_ES",
-  "pathPrefix": "./",
-  "countryName": "Espanya",
-  "brand_sub": "Vinils · Vilanova i la Geltrú",
-  "nav": {
-    "s1": "La botiga",
-    "s2": "Què hi trobaràs",
-    "s3": "Com comprar",
-    "s4": "Darrere el taulell",
-    "s5": "Opinions",
-    "contact": "Contacte",
-    "skip": "Ves al contingut principal",
-    "label": "Navegació principal"
-  },
-  "hero": {
-    "eyebrow": "Carrer de la Unió, 23 · Vilanova i la Geltrú",
-    "title": "Botiga de vinils a Vilanova",
-    "subtitle": "Discos nous i de segona mà, rock clàssic i coses que no trobes enlloc. Es pot escoltar el disc abans de decidir-se, i sempre hi ha algú que en sap.",
-    "ctaPrimary": "Trucar a la botiga",
-    "ctaSecondary": "Com arribar-hi",
-    "fact1": "Vinils nous i de segona mà",
-    "fact2": "Rock, jazz i novetats",
-    "fact3": "Es pot escoltar abans de comprar",
-    "viewOnGoogle": "Veure la fitxa a Google",
-    "photoAlt": "Interior de la botiga de vinils, amb les prestatgeries plenes de discos",
-    "photoCredit": "Foto"
-  },
-  "about": {
-    "eyebrow": "La botiga",
-    "title": "Una botiga on els discos es trien amb les orelles",
-    "lead": "Pere Oriol Records és una botiga de vinils al Carrer de la Unió, a Vilanova. Ven discos nous i de segona mà i és parada obligada per a qui col·lecciona.",
-    "body1": "Les prestatgeries estan ordenades per gènere, i darrere del taulell hi ha algú que sap què hi ha i què falta. Es pot preguntar per un disc concret, demanar que se n'encarregui un o passar una estona remenant sense que ningú et vingui a vendre res.",
-    "body2": "Els clients en parlen com d'un lloc on sempre es troba alguna cosa: el disc que buscaves des de feia anys i un altre que no sabies que volies. Els preus són raonables i es pot escoltar abans de comprar.",
-    "fact1Label": "On som",
-    "fact1Value": "Carrer de la Unió",
-    "fact2Label": "Gèneres",
-    "fact2Value": "Rock, jazz i més",
-    "fact3Label": "Estat",
-    "fact3Value": "Revisat i escoltable",
-    "fact4Label": "Preus",
-    "fact4Value": "Raonables"
-  },
-  "features": {
-    "eyebrow": "Què hi trobaràs",
-    "title": "El que hi ha a la botiga",
-    "lead": "Discos ordenats per gènere, amb una part de novetats i una altra de segona mà que canvia sovint.",
-    "items": {
-      "p1": {
-        "title": "Rock i clàssics",
-        "text": "El rock de sempre en vinil, incloent-hi títols que costen de trobar a Europa."
-      },
-      "p2": {
-        "title": "Jazz i soul",
-        "text": "Una secció petita i triada, amb originals i reedicions a bon preu."
-      },
-      "p3": {
-        "title": "Novetats",
-        "text": "El que surt cada mes, per a qui vol sentir el disc abans que arribi a les plataformes."
-      },
-      "p4": {
-        "title": "Segona mà",
-        "text": "Discos revisats, amb l'estat indicat, per a qui busca una peça concreta o una ganga."
-      },
-      "p5": {
-        "title": "Encàrrecs",
-        "text": "Si un títol no hi és, es pot demanar al distribuïdor i avisar quan arriba."
-      },
-      "p6": {
-        "title": "Escoltar a la botiga",
-        "text": "Un plat i uns auriculars per provar el disc abans de decidir-se."
-      }
-    }
-  },
-  "menu": {
-    "eyebrow": "Com comprar",
-    "title": "Entrar, remenar i escoltar",
-    "lead": "No cal comprar res per passar una estona mirant les prestatgeries.",
-    "note": "Si vens a buscar un regal, digues per a qui és i quin estil li agrada: és més fàcil encertar-ho que amb una llista.",
-    "items": {
-      "s1": {
-        "title": "Mires les prestatgeries",
-        "text": "Ordenades per gènere, amb les novetats i la segona mà barrejades a propòsit."
-      },
-      "s2": {
-        "title": "Preguntes",
-        "text": "Si busques una cosa concreta, es mira si hi és o si es pot encarregar."
-      },
-      "s3": {
-        "title": "Escoltes",
-        "text": "Es pot posar el disc abans de comprar-lo, sobretot si és de segona mà."
-      },
-      "s4": {
-        "title": "Te l'emportes",
-        "text": "Amb una funda protectora si cal, i el consell de com cuidar-lo."
-      }
-    }
-  },
-  "aside": {
-    "eyebrow": "Darrere el taulell",
-    "title": "El disc es toca abans de comprar-lo",
-    "text": "Un disc de segona mà no és el mateix que un de nou: cal mirar l'estat del vinil i de la funda. A la botiga es pot revisar i escoltar, i això fa que no hi hagi sorpreses quan arribes a casa.",
-    "note": "Si busques un títol concret, pregunta-ho: potser hi és sense ser a la prestatgeria, o es pot encarregar.",
-    "chip1": "Rock",
-    "chip2": "Jazz",
-    "chip3": "Novetats",
-    "chip4": "Segona mà"
-  },
-  "reviews": {
-    "eyebrow": "Opinions",
-    "title": "El que diuen els clients",
-    "lead": "Opinions publicades a la fitxa de Google de la botiga, reproduïdes tal com les van escriure.",
-    "starsLabel": "{n} de 5 estrelles",
-    "reviewsWord": "opinions",
-    "onGoogle": "a Google",
-    "readAll": "Llegir totes les opinions",
-    "items": {
-      "r1": {
-        "text": "Una botiga preciosa amb discos increïbles i un propietari que en sap molt. Hi tornaré!",
-        "author": "Monaghan",
-        "meta": "Fa 10 mesos",
-        "stars": "5"
-      },
-      "r2": {
-        "text": "Un lloc molt agradable amb una selecció àmplia de discos a preus raonables. El propietari és molt simpàtic. M'agrada que es puguin escoltar els discos abans de comprar-los.",
-        "author": "Andrei Rachita",
-        "meta": "Fa 2 anys",
-        "stars": "5"
-      },
-      "r3": {
-        "text": "Molt bona selecció a preus molt justos. Molt de rock clàssic en vinil que és difícil de trobar als Estats Units.",
-        "author": "Brian Stone",
-        "meta": "Fa 2 anys",
-        "stars": "5"
-      }
-    }
-  },
-  "contact": {
-    "eyebrow": "Contacte",
-    "title": "Passa per la botiga o truca",
-    "lead": "Per saber si hi ha un títol concret, truca o escriu. Per triar, val la pena venir i remenar.",
-    "addressLabel": "Adreça",
-    "phoneNote": "Trucada directa a la botiga.",
-    "plusCodeLabel": "Plus code",
-    "listingLabel": "Fitxa a Google",
-    "mapNote": "El mapa es carrega quan acceptes les galetes. També pots obrir la ubicació directament a Google Maps.",
-    "mapLoad": "Carregar el mapa",
-    "mapTitle": "Mapa amb la ubicació de la botiga",
-    "ctaCall": "Trucar a la botiga",
-    "ctaDirections": "Indicacions",
-    "whatsappCta": "Escriure per WhatsApp"
-  },
-  "footer": {
-    "tagline": "Botiga de vinils al Carrer de la Unió, Vilanova i la Geltrú.",
-    "navTitle": "Seccions",
-    "contactTitle": "Contacte",
-    "legalTitle": "Informació",
-    "siteLink": "Fitxa a Google",
-    "legal": "Aquest lloc només fa servir galetes analítiques, i només si les accepta. No hi ha publicitat ni perfils de visitants."
-  },
-  "meta": {
-    "title": "Pere Oriol Records · Botiga de vinils a Vilanova · Vilanova i la Geltrú",
-    "description": "Botiga de vinils al Carrer de la Unió, 23, Vilanova i la Geltrú. Discos nous i de segona mà, rock clàssic, jazz i novetats, amb possibilitat d'escoltar-los abans de comprar.",
-    "ogAlt": "Pere Oriol Records, botiga de vinils a Vilanova i la Geltrú"
-  },
-  "brand": {
-    "sub": "Vinils · Vilanova i la Geltrú"
-  },
-  "cookies": {
-    "policy": "Galetes",
-    "accept": "Acceptar",
-    "reject": "Només essencials",
-    "text": "Fem servir galetes analítiques per saber com es consulta el lloc. Pot acceptar-les o quedar-se només amb les essencials."
-  },
-  "a11y": {
-    "langSwitch": "Canvi d'idioma",
-    "menuToggle": "Obre el menú"
-  },
-  "offer": {
-    "kicker": "L'hem feta per al teu negoci",
-    "title": "Només has de decidir si la vols.",
-    "lead": "",
-    "priceWasLabel": "Fer-la des de zero",
-    "priceWas": "800 – 1.800 € + manteniment",
-    "priceNowLabel": "Amb nosaltres",
-    "priceNow": "120 €",
-    "priceNowNote": "l'any + IVA",
-    "priceEquiv": "Són 10 € al mes, tot inclòs.",
-    "features": [
-      "Tres idiomes: català, castellà i anglès",
-      "Preparada per a Google i per als assistents d'IA",
-      "Les teves opinions reals de Google, ja incloses",
-      "Feta per al mòbil, la tauleta i l'ordinador"
-    ],
-    "until": "En línia fins al",
-    "days": "Queden {n} dies",
-    "cta": "Me la quedo",
-    "ctaPhone": "Truca i queda-te-la",
-    "ctaMail": "Escriu-nos i queda-te-la",
-    "contact": "Parla amb algú de l'equip",
-    "call": "Truca'ns",
-    "close": "Tanca",
-    "pill": "Què passa amb aquesta web?",
-    "foot": "Pagament segur. {terms}. Si no la vols, la retirem quan acabi el període sense cap cost.",
-    "termsLabel": "Condicions",
-    "termsHref": "https://static-websites.datarellie.com/conditions.html"
+ "lang": "ca",
+ "locale": "ca_ES",
+ "ogLocale": "ca_ES",
+ "pathPrefix": "./",
+ "countryName": "Espanya",
+ "brand_sub": "Vinils · Vilanova i la Geltrú",
+ "nav": {
+  "s1": "La botiga",
+  "s2": "Què hi trobaràs",
+  "s3": "Com comprar",
+  "s4": "Darrere el taulell",
+  "s5": "Opinions",
+  "contact": "Contacte",
+  "skip": "Ves al contingut principal",
+  "label": "Navegació principal"
+ },
+ "hero": {
+  "eyebrow": "Carrer de la Unió, 23 · Vilanova i la Geltrú",
+  "title": "Botiga de vinils a Vilanova",
+  "subtitle": "Discos nous i de segona mà, rock clàssic i coses que no trobes enlloc. Es pot escoltar el disc abans de decidir-se, i sempre hi ha algú que en sap.",
+  "ctaPrimary": "Trucar a la botiga",
+  "ctaSecondary": "Com arribar-hi",
+  "fact1": "Vinils nous i de segona mà",
+  "fact2": "Rock, jazz i novetats",
+  "fact3": "Es pot escoltar abans de comprar",
+  "viewOnGoogle": "Veure la fitxa a Google",
+  "photoAlt": "Interior de la botiga de vinils, amb les prestatgeries plenes de discos",
+  "photoCredit": "Foto"
+ },
+ "about": {
+  "eyebrow": "La botiga",
+  "title": "Una botiga on els discos es trien amb les orelles",
+  "lead": "Pere Oriol Records és una botiga de vinils al Carrer de la Unió, a Vilanova. Ven discos nous i de segona mà i és parada obligada per a qui col·lecciona.",
+  "body1": "Les prestatgeries estan ordenades per gènere, i darrere del taulell hi ha algú que sap què hi ha i què falta. Es pot preguntar per un disc concret, demanar que se n'encarregui un o passar una estona remenant sense que ningú et vingui a vendre res.",
+  "body2": "Els clients en parlen com d'un lloc on sempre es troba alguna cosa: el disc que buscaves des de feia anys i un altre que no sabies que volies. Els preus són raonables i es pot escoltar abans de comprar.",
+  "fact1Label": "On som",
+  "fact1Value": "Carrer de la Unió",
+  "fact2Label": "Gèneres",
+  "fact2Value": "Rock, jazz i més",
+  "fact3Label": "Estat",
+  "fact3Value": "Revisat i escoltable",
+  "fact4Label": "Preus",
+  "fact4Value": "Raonables"
+ },
+ "features": {
+  "eyebrow": "Què hi trobaràs",
+  "title": "El que hi ha a la botiga",
+  "lead": "Discos ordenats per gènere, amb una part de novetats i una altra de segona mà que canvia sovint.",
+  "items": {
+   "p1": {
+    "title": "Rock i clàssics",
+    "text": "El rock de sempre en vinil, incloent-hi títols que costen de trobar a Europa."
+   },
+   "p2": {
+    "title": "Jazz i soul",
+    "text": "Una secció petita i triada, amb originals i reedicions a bon preu."
+   },
+   "p3": {
+    "title": "Novetats",
+    "text": "El que surt cada mes, per a qui vol sentir el disc abans que arribi a les plataformes."
+   },
+   "p4": {
+    "title": "Segona mà",
+    "text": "Discos revisats, amb l'estat indicat, per a qui busca una peça concreta o una ganga."
+   },
+   "p5": {
+    "title": "Encàrrecs",
+    "text": "Si un títol no hi és, es pot demanar al distribuïdor i avisar quan arriba."
+   },
+   "p6": {
+    "title": "Escoltar a la botiga",
+    "text": "Un plat i uns auriculars per provar el disc abans de decidir-se."
+   }
   }
+ },
+ "menu": {
+  "eyebrow": "Com comprar",
+  "title": "Entrar, remenar i escoltar",
+  "lead": "No cal comprar res per passar una estona mirant les prestatgeries.",
+  "note": "Si vens a buscar un regal, digues per a qui és i quin estil li agrada: és més fàcil encertar-ho que amb una llista.",
+  "items": {
+   "s1": {
+    "title": "Mires les prestatgeries",
+    "text": "Ordenades per gènere, amb les novetats i la segona mà barrejades a propòsit."
+   },
+   "s2": {
+    "title": "Preguntes",
+    "text": "Si busques una cosa concreta, es mira si hi és o si es pot encarregar."
+   },
+   "s3": {
+    "title": "Escoltes",
+    "text": "Es pot posar el disc abans de comprar-lo, sobretot si és de segona mà."
+   },
+   "s4": {
+    "title": "Te l'emportes",
+    "text": "Amb una funda protectora si cal, i el consell de com cuidar-lo."
+   }
+  }
+ },
+ "aside": {
+  "eyebrow": "Darrere el taulell",
+  "title": "El disc es toca abans de comprar-lo",
+  "text": "Un disc de segona mà no és el mateix que un de nou: cal mirar l'estat del vinil i de la funda. A la botiga es pot revisar i escoltar, i això fa que no hi hagi sorpreses quan arribes a casa.",
+  "note": "Si busques un títol concret, pregunta-ho: potser hi és sense ser a la prestatgeria, o es pot encarregar.",
+  "chip1": "Rock",
+  "chip2": "Jazz",
+  "chip3": "Novetats",
+  "chip4": "Segona mà"
+ },
+ "reviews": {
+  "eyebrow": "Opinions",
+  "title": "El que diuen els clients",
+  "lead": "Opinions publicades a la fitxa de Google de la botiga, reproduïdes tal com les van escriure.",
+  "starsLabel": "{n} de 5 estrelles",
+  "reviewsWord": "opinions",
+  "onGoogle": "a Google",
+  "readAll": "Llegir totes les opinions",
+  "items": {
+   "r1": {
+    "text": "Una botiga preciosa amb discos increïbles i un propietari que en sap molt. Hi tornaré!",
+    "author": "Monaghan",
+    "meta": "Fa 10 mesos",
+    "stars": "5"
+   },
+   "r2": {
+    "text": "Un lloc molt agradable amb una selecció àmplia de discos a preus raonables. El propietari és molt simpàtic. M'agrada que es puguin escoltar els discos abans de comprar-los.",
+    "author": "Andrei Rachita",
+    "meta": "Fa 2 anys",
+    "stars": "5"
+   },
+   "r3": {
+    "text": "Molt bona selecció a preus molt justos. Molt de rock clàssic en vinil que és difícil de trobar als Estats Units.",
+    "author": "Brian Stone",
+    "meta": "Fa 2 anys",
+    "stars": "5"
+   }
+  }
+ },
+ "contact": {
+  "eyebrow": "Contacte",
+  "title": "Passa per la botiga o truca",
+  "lead": "Per saber si hi ha un títol concret, truca o escriu. Per triar, val la pena venir i remenar.",
+  "addressLabel": "Adreça",
+  "phoneNote": "Trucada directa a la botiga.",
+  "plusCodeLabel": "Plus code",
+  "listingLabel": "Fitxa a Google",
+  "mapNote": "El mapa es carrega quan acceptes les galetes. També pots obrir la ubicació directament a Google Maps.",
+  "mapLoad": "Carregar el mapa",
+  "mapTitle": "Mapa amb la ubicació de la botiga",
+  "ctaCall": "Trucar a la botiga",
+  "ctaDirections": "Indicacions",
+  "whatsappCta": "Escriure per WhatsApp"
+ },
+ "footer": {
+  "tagline": "Botiga de vinils al Carrer de la Unió, Vilanova i la Geltrú.",
+  "navTitle": "Seccions",
+  "contactTitle": "Contacte",
+  "legalTitle": "Informació",
+  "siteLink": "Fitxa a Google",
+  "legal": "Aquest lloc només fa servir galetes analítiques, i només si les accepta. No hi ha publicitat ni perfils de visitants."
+ },
+ "meta": {
+  "title": "Pere Oriol Records · Botiga de vinils a Vilanova · Vilanova i la Geltrú",
+  "description": "Botiga de vinils al Carrer de la Unió, 23, Vilanova i la Geltrú. Discos nous i de segona mà, rock clàssic, jazz i novetats, amb possibilitat d'escoltar-los abans de comprar.",
+  "ogAlt": "Pere Oriol Records, botiga de vinils a Vilanova i la Geltrú"
+ },
+ "brand": {
+  "sub": "Vinils · Vilanova i la Geltrú"
+ },
+ "cookies": {
+  "policy": "Galetes",
+  "accept": "Acceptar",
+  "reject": "Només essencials",
+  "text": "Fem servir galetes analítiques per saber com es consulta el lloc. Pot acceptar-les o quedar-se només amb les essencials."
+ },
+ "a11y": {
+  "langSwitch": "Canvi d'idioma",
+  "menuToggle": "Obre el menú"
+ },
+ "offer": {
+  "kicker": "L'hem fet a mida per al teu negoci",
+  "title": "Només has de decidir si la vols.",
+  "lead": "",
+  "priceWasLabel": "Fer-la des de zero",
+  "priceWas": "800 – 1.800 € + manteniment",
+  "priceNowLabel": "Amb nosaltres",
+  "priceNow": "120 €",
+  "priceNowNote": "l'any + IVA",
+  "priceEquiv": "Són 10 € al mes, tot inclòs.",
+  "features": [
+   "La teva adreça, el telèfon i el teu horari, tal com són",
+   "Les teves opinions de Google, sense inventar-ne cap",
+   "En català, castellà i anglès",
+   "Subdomini i hosting inclòs",
+   "Dissenyat per a mòbil, tauleta i ordinador"
+  ],
+  "until": "En línia fins al",
+  "days": "Queden {n} dies",
+  "cta": "Me la quedo",
+  "ctaPhone": "Truca i queda-te-la",
+  "ctaMail": "Escriu-nos i queda-te-la",
+  "contact": "Parla amb algú de l'equip",
+  "call": "Truca'ns",
+  "close": "Tanca",
+  "pill": "Què passa amb aquesta web?",
+  "foot": "{terms}",
+  "termsLabel": "Condicions",
+  "termsHref": "https://websites.datarellie.com/conditions.html"
+ }
 }

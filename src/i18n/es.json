@@ -1,211 +1,212 @@
 {
-  "lang": "es",
-  "locale": "es_ES",
-  "ogLocale": "es_ES",
-  "pathPrefix": "../",
-  "countryName": "España",
-  "brand_sub": "Vinils · Vilanova i la Geltrú",
-  "nav": {
-    "s1": "La tienda",
-    "s2": "Qué encontrarás",
-    "s3": "Cómo comprar",
-    "s4": "Detrás del mostrador",
-    "s5": "Opiniones",
-    "contact": "Contacto",
-    "skip": "Ve al contenido principal",
-    "label": "Navegación principal"
-  },
-  "hero": {
-    "eyebrow": "Carrer de la Unió, 23 · Vilanova i la Geltrú",
-    "title": "Botiga de vinils a Vilanova",
-    "subtitle": "Discos nuevos y de segunda mano, rock clásico y cosas que no encuentras en ningún otro sitio. Se puede escuchar el disco antes de decidirse, y siempre hay alguien que sabe.",
-    "ctaPrimary": "Llamar a la tienda",
-    "ctaSecondary": "Cómo llegar",
-    "fact1": "Vinilos nuevos y de segunda mano",
-    "fact2": "Rock, jazz y novedades",
-    "fact3": "Se puede escuchar antes de comprar",
-    "viewOnGoogle": "Ver la ficha en Google",
-    "photoAlt": "Interior de la tienda de vinilos, con las estanterías llenas de discos",
-    "photoCredit": "Foto",
-    "headline": "Tienda de vinilos en Vilanova"
-  },
-  "about": {
-    "eyebrow": "La tienda",
-    "title": "Una tienda donde los discos se eligen con los oídos",
-    "lead": "Pere Oriol Records es una tienda de vinilos en la calle de la Unió, en Vilanova. Vende discos nuevos y de segunda mano y es parada obligada para quien colecciona.",
-    "body1": "Las estanterías están ordenadas por género, y detrás del mostrador hay alguien que sabe qué hay y qué falta. Se puede preguntar por un disco concreto, pedir que se encargue uno o pasar un rato rebuscando sin que nadie te venga a vender nada.",
-    "body2": "Los clientes hablan de ella como un sitio donde siempre se encuentra algo: el disco que buscabas desde hacía años y otro que no sabías que querías. Los precios son razonables y se puede escuchar antes de comprar.",
-    "fact1Label": "On som",
-    "fact1Value": "Carrer de la Unió",
-    "fact2Label": "Gèneres",
-    "fact2Value": "Rock, jazz i més",
-    "fact3Label": "Estat",
-    "fact3Value": "Revisat i escoltable",
-    "fact4Label": "Preus",
-    "fact4Value": "Raonables"
-  },
-  "features": {
-    "eyebrow": "Qué encontrarás",
-    "title": "Lo que hay en la tienda",
-    "lead": "Discos ordenados por género, con una parte de novedades y otra de segunda mano que cambia a menudo.",
-    "items": {
-      "p1": {
-        "title": "Rock y clásicos",
-        "text": "El rock de siempre en vinilo, incluidos títulos que cuesta encontrar en Europa."
-      },
-      "p2": {
-        "title": "Jazz y soul",
-        "text": "Una sección pequeña y elegida, con originales y reediciones a buen precio."
-      },
-      "p3": {
-        "title": "Novedades",
-        "text": "Lo que sale cada mes, para quien quiere oír el disco antes de que llegue a las plataformas."
-      },
-      "p4": {
-        "title": "Segunda mano",
-        "text": "Discos revisados, con el estado indicado, para quien busca una pieza concreta o una ganga."
-      },
-      "p5": {
-        "title": "Encargos",
-        "text": "Si un título no está, se puede pedir al distribuidor y avisar cuando llega."
-      },
-      "p6": {
-        "title": "Escuchar en la tienda",
-        "text": "Un tocadiscos y unos auriculares para probar el disco antes de decidirse."
-      }
-    }
-  },
-  "menu": {
-    "eyebrow": "Cómo comprar",
-    "title": "Entrar, rebuscar y escuchar",
-    "lead": "No hace falta comprar nada para pasar un rato mirando las estanterías.",
-    "note": "Si vienes a buscar un regalo, di para quién es y qué estilo le gusta: es más fácil acertar que con una lista.",
-    "items": {
-      "s1": {
-        "title": "Miras las estanterías",
-        "text": "Ordenadas por género, con las novedades y la segunda mano mezcladas a propósito."
-      },
-      "s2": {
-        "title": "Preguntas",
-        "text": "Si buscas algo concreto, se mira si está o si se puede encargar."
-      },
-      "s3": {
-        "title": "Escuchas",
-        "text": "Se puede poner el disco antes de comprarlo, sobre todo si es de segunda mano."
-      },
-      "s4": {
-        "title": "Te lo llevas",
-        "text": "Con una funda protectora si hace falta, y el consejo de cómo cuidarlo."
-      }
-    }
-  },
-  "aside": {
-    "eyebrow": "Detrás del mostrador",
-    "title": "El disco se toca antes de comprarlo",
-    "text": "Un disco de segunda mano no es lo mismo que uno nuevo: hay que mirar el estado del vinilo y de la funda. En la tienda se puede revisar y escuchar, y eso hace que no haya sorpresas al llegar a casa.",
-    "note": "Si buscas un título concreto, pregúntalo: puede estar sin ser en la estantería, o se puede encargar.",
-    "chip1": "Rock",
-    "chip2": "Jazz",
-    "chip3": "Novedades",
-    "chip4": "Segunda mano"
-  },
-  "reviews": {
-    "eyebrow": "Opiniones",
-    "title": "Lo que dicen los clientes",
-    "lead": "Opiniones publicadas en la ficha de Google de la tienda, reproducidas tal como las escribieron.",
-    "starsLabel": "{n} de 5 estrellas",
-    "reviewsWord": "opiniones",
-    "onGoogle": "en Google",
-    "readAll": "Leer todas las opiniones",
-    "items": {
-      "r1": {
-        "text": "Una tienda preciosa con discos increíbles y un propietario que sabe mucho. ¡Volveré!",
-        "author": "Monaghan",
-        "meta": "Hace 10 meses",
-        "stars": 5
-      },
-      "r2": {
-        "text": "Un sitio muy agradable con una selección amplia de discos a precios razonables. El propietario es muy simpático. Me gusta que se puedan escuchar los discos antes de comprarlos.",
-        "author": "Andrei Rachita",
-        "meta": "Hace 2 años",
-        "stars": 5
-      },
-      "r3": {
-        "text": "Muy buena selección a precios muy justos. Mucho rock clásico en vinilo que es difícil de encontrar en Estados Unidos.",
-        "author": "Brian Stone",
-        "meta": "Hace 2 años",
-        "stars": 5
-      }
-    }
-  },
-  "contact": {
-    "eyebrow": "Contacto",
-    "title": "Pasa por la tienda o llama",
-    "lead": "Para saber si hay un título concreto, llama o escribe. Para elegir, merece la pena venir y rebuscar.",
-    "addressLabel": "Dirección",
-    "phoneNote": "Llamada directa a la tienda.",
-    "plusCodeLabel": "Plus code",
-    "listingLabel": "Ficha en Google",
-    "mapNote": "El mapa se carga cuando aceptas las cookies. También puedes abrir la ubicación directamente en Google Maps.",
-    "mapLoad": "Cargar el mapa",
-    "mapTitle": "Mapa con la ubicación de la tienda",
-    "ctaCall": "Llamar a la tienda",
-    "ctaDirections": "Indicaciones",
-    "whatsappCta": "Escribir por WhatsApp"
-  },
-  "footer": {
-    "tagline": "Tienda de vinilos en la calle de la Unió, Vilanova i la Geltrú.",
-    "navTitle": "Secciones",
-    "contactTitle": "Contacto",
-    "legalTitle": "Información",
-    "siteLink": "Ficha en Google",
-    "legal": "Este sitio solo usa cookies analíticas, y solo si las aceptas. No hay publicidad ni perfiles de visitantes."
-  },
-  "meta": {
-    "title": "Pere Oriol Records · Botiga de vinils a Vilanova · Vilanova i la Geltrú",
-    "description": "Botiga de vinils al Carrer de la Unió, 23, Vilanova i la Geltrú. Discos nous i de segona mà, rock clàssic, jazz i novetats, amb possibilitat d'escoltar-los abans de comprar.",
-    "ogAlt": "Pere Oriol Records, botiga de vinils a Vilanova i la Geltrú"
-  },
-  "brand": {
-    "sub": "Vinilos · Vilanova i la Geltrú"
-  },
-  "cookies": {
-    "policy": "Cookies",
-    "accept": "Aceptar",
-    "reject": "Solo esenciales",
-    "text": "Usamos cookies analíticas para saber cómo se consulta el sitio. Puedes aceptarlas o quedarte solo con las esenciales."
-  },
-  "a11y": {
-    "langSwitch": "Cambio de idioma",
-    "menuToggle": "Abre el menú"
-  },
-  "offer": {
-    "kicker": "La hemos hecho para tu negocio",
-    "title": "Solo tienes que decidir si la quieres.",
-    "lead": "",
-    "priceWasLabel": "Hacerla desde cero",
-    "priceWas": "800 – 1.800 € + mantenimiento",
-    "priceNowLabel": "Con nosotros",
-    "priceNow": "120 €",
-    "priceNowNote": "al año + IVA",
-    "priceEquiv": "Son 10 € al mes, todo incluido.",
-    "features": [
-      "Tres idiomas: catalán, castellano e inglés",
-      "Preparada para Google y para los asistentes de IA",
-      "Tus opiniones reales de Google, ya incluidas",
-      "Hecha para el móvil, la tableta y el ordenador"
-    ],
-    "until": "En línea hasta el",
-    "days": "Quedan {n} días",
-    "cta": "Me la quedo",
-    "ctaPhone": "Llama y quédate con ella",
-    "ctaMail": "Escríbenos y quédate con ella",
-    "contact": "Habla con alguien del equipo",
-    "call": "Llámanos",
-    "close": "Cerrar",
-    "pill": "¿Qué pasa con esta web?",
-    "foot": "Pago seguro. {terms}. Si no la quieres, la retiramos al acabar el periodo sin coste.",
-    "termsLabel": "Condiciones",
-    "termsHref": "https://static-websites.datarellie.com/conditions.html"
+ "lang": "es",
+ "locale": "es_ES",
+ "ogLocale": "es_ES",
+ "pathPrefix": "../",
+ "countryName": "España",
+ "brand_sub": "Vinils · Vilanova i la Geltrú",
+ "nav": {
+  "s1": "La tienda",
+  "s2": "Qué encontrarás",
+  "s3": "Cómo comprar",
+  "s4": "Detrás del mostrador",
+  "s5": "Opiniones",
+  "contact": "Contacto",
+  "skip": "Ve al contenido principal",
+  "label": "Navegación principal"
+ },
+ "hero": {
+  "eyebrow": "Carrer de la Unió, 23 · Vilanova i la Geltrú",
+  "title": "Botiga de vinils a Vilanova",
+  "subtitle": "Discos nuevos y de segunda mano, rock clásico y cosas que no encuentras en ningún otro sitio. Se puede escuchar el disco antes de decidirse, y siempre hay alguien que sabe.",
+  "ctaPrimary": "Llamar a la tienda",
+  "ctaSecondary": "Cómo llegar",
+  "fact1": "Vinilos nuevos y de segunda mano",
+  "fact2": "Rock, jazz y novedades",
+  "fact3": "Se puede escuchar antes de comprar",
+  "viewOnGoogle": "Ver la ficha en Google",
+  "photoAlt": "Interior de la tienda de vinilos, con las estanterías llenas de discos",
+  "photoCredit": "Foto",
+  "headline": "Tienda de vinilos en Vilanova"
+ },
+ "about": {
+  "eyebrow": "La tienda",
+  "title": "Una tienda donde los discos se eligen con los oídos",
+  "lead": "Pere Oriol Records es una tienda de vinilos en la calle de la Unió, en Vilanova. Vende discos nuevos y de segunda mano y es parada obligada para quien colecciona.",
+  "body1": "Las estanterías están ordenadas por género, y detrás del mostrador hay alguien que sabe qué hay y qué falta. Se puede preguntar por un disco concreto, pedir que se encargue uno o pasar un rato rebuscando sin que nadie te venga a vender nada.",
+  "body2": "Los clientes hablan de ella como un sitio donde siempre se encuentra algo: el disco que buscabas desde hacía años y otro que no sabías que querías. Los precios son razonables y se puede escuchar antes de comprar.",
+  "fact1Label": "On som",
+  "fact1Value": "Carrer de la Unió",
+  "fact2Label": "Gèneres",
+  "fact2Value": "Rock, jazz i més",
+  "fact3Label": "Estat",
+  "fact3Value": "Revisat i escoltable",
+  "fact4Label": "Preus",
+  "fact4Value": "Raonables"
+ },
+ "features": {
+  "eyebrow": "Qué encontrarás",
+  "title": "Lo que hay en la tienda",
+  "lead": "Discos ordenados por género, con una parte de novedades y otra de segunda mano que cambia a menudo.",
+  "items": {
+   "p1": {
+    "title": "Rock y clásicos",
+    "text": "El rock de siempre en vinilo, incluidos títulos que cuesta encontrar en Europa."
+   },
+   "p2": {
+    "title": "Jazz y soul",
+    "text": "Una sección pequeña y elegida, con originales y reediciones a buen precio."
+   },
+   "p3": {
+    "title": "Novedades",
+    "text": "Lo que sale cada mes, para quien quiere oír el disco antes de que llegue a las plataformas."
+   },
+   "p4": {
+    "title": "Segunda mano",
+    "text": "Discos revisados, con el estado indicado, para quien busca una pieza concreta o una ganga."
+   },
+   "p5": {
+    "title": "Encargos",
+    "text": "Si un título no está, se puede pedir al distribuidor y avisar cuando llega."
+   },
+   "p6": {
+    "title": "Escuchar en la tienda",
+    "text": "Un tocadiscos y unos auriculares para probar el disco antes de decidirse."
+   }
   }
+ },
+ "menu": {
+  "eyebrow": "Cómo comprar",
+  "title": "Entrar, rebuscar y escuchar",
+  "lead": "No hace falta comprar nada para pasar un rato mirando las estanterías.",
+  "note": "Si vienes a buscar un regalo, di para quién es y qué estilo le gusta: es más fácil acertar que con una lista.",
+  "items": {
+   "s1": {
+    "title": "Miras las estanterías",
+    "text": "Ordenadas por género, con las novedades y la segunda mano mezcladas a propósito."
+   },
+   "s2": {
+    "title": "Preguntas",
+    "text": "Si buscas algo concreto, se mira si está o si se puede encargar."
+   },
+   "s3": {
+    "title": "Escuchas",
+    "text": "Se puede poner el disco antes de comprarlo, sobre todo si es de segunda mano."
+   },
+   "s4": {
+    "title": "Te lo llevas",
+    "text": "Con una funda protectora si hace falta, y el consejo de cómo cuidarlo."
+   }
+  }
+ },
+ "aside": {
+  "eyebrow": "Detrás del mostrador",
+  "title": "El disco se toca antes de comprarlo",
+  "text": "Un disco de segunda mano no es lo mismo que uno nuevo: hay que mirar el estado del vinilo y de la funda. En la tienda se puede revisar y escuchar, y eso hace que no haya sorpresas al llegar a casa.",
+  "note": "Si buscas un título concreto, pregúntalo: puede estar sin ser en la estantería, o se puede encargar.",
+  "chip1": "Rock",
+  "chip2": "Jazz",
+  "chip3": "Novedades",
+  "chip4": "Segunda mano"
+ },
+ "reviews": {
+  "eyebrow": "Opiniones",
+  "title": "Lo que dicen los clientes",
+  "lead": "Opiniones publicadas en la ficha de Google de la tienda, reproducidas tal como las escribieron.",
+  "starsLabel": "{n} de 5 estrellas",
+  "reviewsWord": "opiniones",
+  "onGoogle": "en Google",
+  "readAll": "Leer todas las opiniones",
+  "items": {
+   "r1": {
+    "text": "Una tienda preciosa con discos increíbles y un propietario que sabe mucho. ¡Volveré!",
+    "author": "Monaghan",
+    "meta": "Hace 10 meses",
+    "stars": 5
+   },
+   "r2": {
+    "text": "Un sitio muy agradable con una selección amplia de discos a precios razonables. El propietario es muy simpático. Me gusta que se puedan escuchar los discos antes de comprarlos.",
+    "author": "Andrei Rachita",
+    "meta": "Hace 2 años",
+    "stars": 5
+   },
+   "r3": {
+    "text": "Muy buena selección a precios muy justos. Mucho rock clásico en vinilo que es difícil de encontrar en Estados Unidos.",
+    "author": "Brian Stone",
+    "meta": "Hace 2 años",
+    "stars": 5
+   }
+  }
+ },
+ "contact": {
+  "eyebrow": "Contacto",
+  "title": "Pasa por la tienda o llama",
+  "lead": "Para saber si hay un título concreto, llama o escribe. Para elegir, merece la pena venir y rebuscar.",
+  "addressLabel": "Dirección",
+  "phoneNote": "Llamada directa a la tienda.",
+  "plusCodeLabel": "Plus code",
+  "listingLabel": "Ficha en Google",
+  "mapNote": "El mapa se carga cuando aceptas las cookies. También puedes abrir la ubicación directamente en Google Maps.",
+  "mapLoad": "Cargar el mapa",
+  "mapTitle": "Mapa con la ubicación de la tienda",
+  "ctaCall": "Llamar a la tienda",
+  "ctaDirections": "Indicaciones",
+  "whatsappCta": "Escribir por WhatsApp"
+ },
+ "footer": {
+  "tagline": "Tienda de vinilos en la calle de la Unió, Vilanova i la Geltrú.",
+  "navTitle": "Secciones",
+  "contactTitle": "Contacto",
+  "legalTitle": "Información",
+  "siteLink": "Ficha en Google",
+  "legal": "Este sitio solo usa cookies analíticas, y solo si las aceptas. No hay publicidad ni perfiles de visitantes."
+ },
+ "meta": {
+  "title": "Pere Oriol Records · Botiga de vinils a Vilanova · Vilanova i la Geltrú",
+  "description": "Botiga de vinils al Carrer de la Unió, 23, Vilanova i la Geltrú. Discos nous i de segona mà, rock clàssic, jazz i novetats, amb possibilitat d'escoltar-los abans de comprar.",
+  "ogAlt": "Pere Oriol Records, botiga de vinils a Vilanova i la Geltrú"
+ },
+ "brand": {
+  "sub": "Vinilos · Vilanova i la Geltrú"
+ },
+ "cookies": {
+  "policy": "Cookies",
+  "accept": "Aceptar",
+  "reject": "Solo esenciales",
+  "text": "Usamos cookies analíticas para saber cómo se consulta el sitio. Puedes aceptarlas o quedarte solo con las esenciales."
+ },
+ "a11y": {
+  "langSwitch": "Cambio de idioma",
+  "menuToggle": "Abre el menú"
+ },
+ "offer": {
+  "kicker": "La hemos hecho a medida para tu negocio",
+  "title": "Solo tienes que decidir si la quieres.",
+  "lead": "",
+  "priceWasLabel": "Hacerla desde cero",
+  "priceWas": "800 – 1.800 € + mantenimiento",
+  "priceNowLabel": "Con nosotros",
+  "priceNow": "120 €",
+  "priceNowNote": "al año + IVA",
+  "priceEquiv": "Son 10 € al mes, todo incluido.",
+  "features": [
+   "Tu dirección, tu teléfono y tu horario, tal como son",
+   "Tus opiniones de Google, sin inventar ninguna",
+   "En catalán, castellano e inglés",
+   "Subdominio y hosting incluido",
+   "Diseñado para móvil, tableta y ordenador"
+  ],
+  "until": "En línea hasta el",
+  "days": "Quedan {n} días",
+  "cta": "Me la quedo",
+  "ctaPhone": "Llama y quédate con ella",
+  "ctaMail": "Escríbenos y quédate con ella",
+  "contact": "Habla con alguien del equipo",
+  "call": "Llámanos",
+  "close": "Cerrar",
+  "pill": "¿Qué pasa con esta web?",
+  "foot": "{terms}",
+  "termsLabel": "Condiciones",
+  "termsHref": "https://websites.datarellie.com/conditions.html"
+ }
 }
