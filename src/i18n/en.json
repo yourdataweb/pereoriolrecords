@@ -4,7 +4,7 @@
   "ogLocale": "en_GB",
   "pathPrefix": "../",
   "countryName": "Spain",
-  "brand_sub": "Vinils · Vilanova i la Geltrú",
+  "brand_sub": "Records · Vilanova i la Geltrú",
   "nav": {
     "s1": "The shop",
     "s2": "What you'll find",
@@ -17,7 +17,7 @@
   },
   "hero": {
     "eyebrow": "Carrer de la Unió, 23 · Vilanova i la Geltrú",
-    "title": "Botiga de vinils a Vilanova",
+    "title": "Record shop in Vilanova",
     "subtitle": "New and second-hand records, classic rock and things you will not find elsewhere. You can listen before deciding, and there is always someone who knows.",
     "ctaPrimary": "Call the shop",
     "ctaSecondary": "Get directions",
@@ -35,14 +35,14 @@
     "lead": "Pere Oriol Records is a record shop on Carrer de la Unió in Vilanova. It sells new and second-hand vinyl and is a regular stop for collectors.",
     "body1": "The shelves are arranged by genre, and behind the counter is someone who knows what is there and what is missing. You can ask for a particular record, have one ordered in, or spend a while digging without anyone trying to sell you anything.",
     "body2": "Customers describe it as a place where you always find something: the record you had been hunting for years and another you did not know you wanted. Prices are fair and you can listen before buying.",
-    "fact1Label": "On som",
+    "fact1Label": "Where we are",
     "fact1Value": "Carrer de la Unió",
-    "fact2Label": "Gèneres",
-    "fact2Value": "Rock, jazz i més",
-    "fact3Label": "Estat",
-    "fact3Value": "Revisat i escoltable",
-    "fact4Label": "Preus",
-    "fact4Value": "Raonables",
+    "fact2Label": "Fabrics",
+    "fact2Value": "Rock, jazz and more",
+    "fact3Label": "Condition",
+    "fact3Value": "Checked and can be listened to",
+    "fact4Label": "Prices",
+    "fact4Value": "Reasonable",
     "illustrationAlt": "Illustration of a shop with stocked shelves and a counter"
   },
   "features": {
@@ -163,9 +163,9 @@
     "legal": "This site only uses analytics cookies, and only if you accept them. No advertising, no visitor profiles."
   },
   "meta": {
-    "title": "Pere Oriol Records · Botiga de vinils a Vilanova · Vilanova i la Geltrú",
-    "description": "Botiga de vinils al Carrer de la Unió, 23, Vilanova i la Geltrú. Discos nous i de segona mà, rock clàssic, jazz i novetats, amb possibilitat d'escoltar-los abans de comprar.",
-    "ogAlt": "Pere Oriol Records, botiga de vinils a Vilanova i la Geltrú"
+    "title": "Pere Oriol Records · Record shop in Vilanova · Vilanova i la Geltrú",
+    "description": "Record shop at Carrer de la Unió, 23, Vilanova i la Geltrú. New and second-hand records, classic rock, jazz and new releases, and you can listen before you buy.",
+    "ogAlt": "Pere Oriol Records, record shop in Vilanova i la Geltrú"
   },
   "brand": {
     "sub": "Records · Vilanova i la Geltrú"
@@ -189,7 +189,7 @@
     "priceNowLabel": "With us",
     "priceNow": "€120",
     "priceNowNote": "a year + VAT",
-    "priceEquiv": "That is €10 a month, all included.",
+    "priceEquiv": "",
     "features": [
       "Three languages: Catalan, Spanish and English",
       "Ready for Google and for AI assistants",
@@ -207,6 +207,6 @@
     "pill": "What is this website?",
     "foot": "Secure payment. {terms}. If you do not want it, we take it down when the period ends at no cost.",
     "termsLabel": "Terms",
-    "termsHref": "https://static-websites.datarellie.com/conditions.html"
+    "termsHref": "https://websites.datarellie.com/conditions.html"
   }
 }

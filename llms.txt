@@ -48,11 +48,11 @@ No cal comprar res per passar una estona mirant les prestatgeries.
 
 ## Languages
 
-- [Català](https://pereoriolrecords.vilanovailageltru.info/) — default
-- [Español](https://pereoriolrecords.vilanovailageltru.info/es/)
-- [English](https://pereoriolrecords.vilanovailageltru.info/en/)
+- [Català](https://pere-oriol-records-botiga-de-venda-de-vinils.vilanovailageltru.info/) — default
+- [Español](https://pere-oriol-records-botiga-de-venda-de-vinils.vilanovailageltru.info/es/)
+- [English](https://pere-oriol-records-botiga-de-venda-de-vinils.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://pereoriolrecords.vilanovailageltru.info
-- Sitemap: https://pereoriolrecords.vilanovailageltru.info/sitemap.xml
+- Home: https://pere-oriol-records-botiga-de-venda-de-vinils.vilanovailageltru.info
+- Sitemap: https://pere-oriol-records-botiga-de-venda-de-vinils.vilanovailageltru.info/sitemap.xml
